@@ -2,6 +2,8 @@
 
 A modern, responsive web application to track and visualize your Steam playtime statistics. Built with React, Vite, and Netlify Edge Functions.
 
+[![Netlify Status](https://api.netlify.com/api/v1/badges/22dfd2e1-a325-4427-b1ad-eaab237e057b/deploy-status)](https://app.netlify.com/projects/steam-playtime-tracker/deploys)
+
 ## Features
 
 - 🎮 **Track Playtime**: View your total playtime for all your Steam games.
